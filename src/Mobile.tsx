@@ -11,7 +11,7 @@ const imgLine = "/assets/8c731f67-7762-403f-b430-dffb907a1948.svg";
 const imgIconCircle = "/assets/ae9c291e-9b11-4fe9-b951-365346d91488.svg";
 const imgIconCircle1 = "/assets/3f6368b5-c12c-4fbd-bb53-3abf49b987c7.svg";
 const imgIconCircle2 = "/assets/b9189281-a228-49e1-af55-06c4dffefa93.svg";
-const imgIconCircle3 = "/assets/8eeccab6-731d-45ab-9017-91d8ad3f5362.svg";
+const imgServicePhone = "/assets/1ec2e17b-7b7f-4942-941e-3084a1c23672.svg";
 const imgIconCircle4 = "/assets/99dd2df7-4d98-4e8a-bbd4-5f4b9c74528c.svg";
 const imgLine1 = "/assets/7a9394a7-dff4-4dc2-8eec-ac8d897829ce.svg";
 const imgIconBadge = "/assets/8fb1fd09-475c-4060-976b-ab9a110e7089.svg";
@@ -250,8 +250,8 @@ export default function NexusMobileLanding() {
             </div>
           </div>
           <div className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] items-start p-[20px] relative rounded-[8px] shrink-0 w-full" data-node-id="1:231" data-name="service-card">
-            <div className="relative shrink-0 size-[44px]" data-node-id="1:232" data-name="icon-circle">
-              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIconCircle3} />
+            <div className="bg-[#f5efea] content-stretch flex items-center justify-center relative rounded-[24px] shrink-0 size-[44px]" data-node-id="1:232" data-name="icon-circle">
+              <img alt="" src={imgServicePhone} />
             </div>
             <div className="[word-break:break-word] content-stretch flex flex-col gap-[6px] items-start relative shrink-0 w-full" data-node-id="1:234" data-name="card-content">
               <p className="font-['Cormorant_Garamond:Bold'] font-bold leading-[normal] relative shrink-0 text-[#1a1a1a] text-[18px] w-full" data-node-id="1:235">

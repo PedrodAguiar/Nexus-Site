@@ -2,7 +2,13 @@ import React from "react";
 
 const imgPhoneCall = "/assets/1ec2e17b-7b7f-4942-941e-3084a1c23672.svg";
 const imgChevronRight = "/assets/8ec9e483-d57d-4081-b14d-503264eff71d.svg";
-const imgChartColumn = "/assets/cfd0262e-76ea-4ee8-bf46-2d3164ff8941.svg";
+const serviceIcons = [
+  "/assets/ae9c291e-9b11-4fe9-b951-365346d91488.svg",
+  "/assets/3f6368b5-c12c-4fbd-bb53-3abf49b987c7.svg",
+  "/assets/b9189281-a228-49e1-af55-06c4dffefa93.svg",
+  imgPhoneCall,
+  "/assets/99dd2df7-4d98-4e8a-bbd4-5f4b9c74528c.svg",
+];
 const imgHeroImage = "/assets/0a50d287-0a27-4131-8a46-292087bfd5e3.png";
 const imgHeroImage1 = "/assets/9a1f2715-cae1-4b3e-b9a7-c1d3e1affb58.png";
 const imgImage1 = "/assets/aef3ed1a-f799-4389-b34c-06144b4d131d.png";
@@ -54,14 +60,16 @@ type ServiceCardProps = {
   className?: string;
   description?: string;
   title?: string;
+  icon: string;
+  phone?: boolean;
 };
 
-function ServiceCard({ className, description = "Descrição do serviço oferecido pela Nexus.", title = "Título do Serviço" }: ServiceCardProps) {
+function ServiceCard({ className, description = "Descrição do serviço oferecido pela Nexus.", title = "Título do Serviço", icon, phone = false }: ServiceCardProps) {
   return (
     <div className={className || "bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] w-[230px]"} data-node-id="1:448" data-name="Service Card">
       <div className="bg-[#f5efea] content-stretch flex flex-col items-center justify-center relative rounded-[24px] shrink-0 size-[48px]" data-node-id="1:449" data-name="icon-circle">
-        <div className="relative shrink-0 size-[20px]" data-node-id="1:450" data-name="chart-column">
-          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChartColumn} />
+        <div className={phone ? "relative shrink-0 size-[20px]" : "relative shrink-0 size-[44px]"}>
+          <img alt="" className="absolute block inset-0 max-w-none" src={icon} />
         </div>
       </div>
       <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-node-id="1:452" data-name="card-content">
@@ -312,11 +320,11 @@ export default function NexusDesktopLanding() {
           </p>
         </div>
         <div className="content-stretch flex gap-[24px] items-start relative shrink-0 w-full" data-node-id="1:46" data-name="services-grid">
-          <ServiceCard className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Avaliação profunda das características físicas, potencial de mercado e público-alvo ideal." title="Análise do Imóvel" />
-          <ServiceCard className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Estudo comparativo de mercado para encontrar o valor ótimo de rentabilidade sem ociosidade." title="Posicionamento de Valor" />
-          <ServiceCard className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Fotografia profissional e anúncios impulsionados nos portais premium de maior relevância." title="Divulgação Estratégica" />
-          <ServiceCard className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Triagem rigorosa de interessados, visitas agendadas e conduzidas por consultores experientes." title="Atendimento Especializado" />
-          <ServiceCard className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Elaboração segura de contratos e vistorias detalhadas com validade jurídica digital." title="Apoio na Documentação" />
+          <ServiceCard icon={serviceIcons[0]} className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Avaliação profunda das características físicas, potencial de mercado e público-alvo ideal." title="Análise do Imóvel" />
+          <ServiceCard icon={serviceIcons[1]} className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Estudo comparativo de mercado para encontrar o valor ótimo de rentabilidade sem ociosidade." title="Posicionamento de Valor" />
+          <ServiceCard icon={serviceIcons[2]} className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Fotografia profissional e anúncios impulsionados nos portais premium de maior relevância." title="Divulgação Estratégica" />
+          <ServiceCard icon={serviceIcons[3]} phone className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Triagem rigorosa de interessados, visitas agendadas e conduzidas por consultores experientes." title="Atendimento Especializado" />
+          <ServiceCard icon={serviceIcons[4]} className="bg-white border border-[#eae6e1] border-solid content-stretch flex flex-col gap-[16px] h-[246px] items-start p-[24px] relative rounded-[8px] shrink-0 w-[230px]" description="Elaboração segura de contratos e vistorias detalhadas com validade jurídica digital." title="Apoio na Documentação" />
         </div>
       </div>
       <div className="bg-[#faf8f5] content-stretch flex flex-col gap-[64px] items-start px-[80px] py-[100px] relative shrink-0 w-full" data-node-id="1:52" data-name="how-it-works-section">
